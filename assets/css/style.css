@@ -68,7 +68,7 @@ h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
 .section-dark { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; }
 .section-tint { background: var(--tint); }
 
-.about { max-width: 820px; }
+.about > div { max-width: 820px; }
 .about p { color: #333b47; }
 
 /* Timeline */
