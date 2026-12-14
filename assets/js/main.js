@@ -2,7 +2,7 @@
 // Site settings: edit these when real links are ready.
 // ---------------------------------------------------------------------------
 const LINKS = {
-  prospectus: "#", // TODO: Sponsorship Prospectus URL
+  prospectus: "assets/docs/kcd-sf-bay-area-2027-sponsorship-prospectus.pdf",
   tickets: "#",    // TODO: Tickets URL
   cfp: "#",        // TODO: CFP URL (e.g. Sessionize)
 };

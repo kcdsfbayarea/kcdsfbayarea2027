@@ -8,7 +8,8 @@ Plain HTML/CSS/JS, no build step. Open `index.html` in a browser to preview.
 
 | What | Where |
 | --- | --- |
-| Sponsorship Prospectus / Tickets / CFP links | `LINKS` at the top of `assets/js/main.js` |
+| Sponsorship Prospectus | Upload the PDF as `assets/docs/kcd-sf-bay-area-2027-sponsorship-prospectus.pdf` |
+| Tickets / CFP links | `LINKS` at the top of `assets/js/main.js` |
 | CFP links | Hide automatically after the CFP closes (end of Mar 1, 2027). To remove sooner, delete elements with class `cfp-only` in `index.html`. |
 | Key dates | `#timeline` in `index.html` (statuses update automatically) |
 | Past sponsors / partners | `SPONSORS` and `PARTNERS` in `assets/js/main.js` |
