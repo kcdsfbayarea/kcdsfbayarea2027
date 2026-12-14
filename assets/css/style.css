@@ -141,6 +141,9 @@ h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
 .footer-inner p { margin: 0; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .3rem; }
 .footer a { color: #cfe3ff; }
+.footer-inner > div.footer-col { display: block; }
+.footer-past { margin-top: 1.1rem; }
+.footer-label { font-weight: 600; color: #fff; margin: 0 0 .3rem !important; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
 .legal { font-size: .78rem; opacity: .6; margin-top: 2rem; }
 
 @media (max-width: 960px) {
