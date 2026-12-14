@@ -68,6 +68,12 @@ document.querySelectorAll("[data-link]").forEach((a) => {
   }
 });
 
+// Drop the "Opens Jan 4, 2027" line once the CFP is open
+const CFP_OPENS = new Date("2027-01-04T00:00:00-08:00");
+if (now >= CFP_OPENS) {
+  document.querySelectorAll(".cfp-opens").forEach((el) => el.remove());
+}
+
 // Hide CFP links after the CFP closes
 if (now >= CFP_CLOSES) {
   document.querySelectorAll(".cfp-only").forEach((el) => el.remove());
