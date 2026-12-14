@@ -12,42 +12,43 @@ const CFP_CLOSES = new Date("2027-03-02T00:00:00-08:00");
 const EVENT_START = new Date("2027-06-15T08:00:00-07:00");
 
 // Past sponsors (KCD SF Bay Area 2025 and 2026), from the CNCF community event pages.
-const CDN = "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-cncf/";
+// Logos live in assets/img/sponsors/.
+const LOGO_DIR = "assets/img/sponsors/";
 const SPONSORS = [
-  ["Red Hat", "https://www.redhat.com/", "events/Logo-Red_Hat-A-Standard-RGB.Large-logo-transparent_e8HP8My.png", "2025 · 2026"],
-  ["Intuit", "https://www.linkedin.com/showcase/intuitoss", "events/intuit-logo-super-blue_CJnoXYV.png", "2025 · 2026"],
-  ["Teleport", "https://goteleport.com/", "events/Teleport-Logo_3aMRnrP.png", "2025 · 2026"],
-  ["Plural", "https://www.plural.sh/", "events/Plural-logo-black_HIw7tY7.png", "2026"],
-  ["Akuity", "https://akuity.io/", "events/Akuity-Logo-Color_5wiRTL1.png", "2026"],
-  ["Solo.io", "https://www.solo.io/", "sponsors/blob_jUwM2le", "2026"],
-  ["Testkube", "https://testkube.io/", "events/Testkube_logo_landscape_color-for-light-bgnd-1_xnkG4jp.png", "2026"],
-  ["DuploCloud", "https://duplocloud.com/", "sponsors/blob_b5i4CPY", "2026"],
-  ["Tyk", "https://tyk.io/", "sponsors/blob_S3S6QCu", "2026"],
-  ["vCluster", "https://www.vcluster.com/", "events/vCluster_Horizontal_2colors_UMaFozV.png", "2025"],
-  ["Google", "https://opensource.google/", "events/logo_Google_FullColor_3x_830x271px.original%2520cropped_LHjusbW.png", "2025"],
-  ["Nirmata", "https://nirmata.com/", "events/kyverno-tagline_horizontal-color_large_rvu6O2y.png", "2025"],
-  ["Mirantis", "https://www.mirantis.com/", "events/mirantis-logo-two-color_qpRo6MQ.png", "2025"],
-  ["Komodor", "https://komodor.com/", "events/Komodor-Logo_5d7wjnz.png", "2025"],
-  ["SUSE", "https://www.suse.com/", "events/SUSE_Logo-hor_L_Green-pos_sRGB_8hJMooy.jpg", "2025"],
-  ["groundcover", "https://www.groundcover.com/", "events/groundcover-2_ZpXIqoh.png", "2025"],
-  ["Cast AI", "https://cast.ai/", "events/full-logo-black_aXDHHoM.png", "2025"],
-  ["Sidero Labs", "https://www.siderolabs.com/", "sponsors/Sidero_Black_7w4kcSz.png", "2025"],
-  ["AWS", "https://aws.amazon.com/", "events/AWS_logo_RGB_k3KcK4d.png", "2025"],
-  ["Tigera", "https://www.tigera.io/", "events/TIGERA-Logo-Square_L273zV4.png", "2025"],
-  ["Dagger", "https://dagger.io/", "events/Dagger_Logo_2024_LOGO_Dagger_Color_On-White_Landscape_pkuNKnk.png", "2025"],
-  ["Isovalent", "https://isovalent.com/", "events/Icon-Isovalent_Transition_Right-1_b3PvWMD.png", "2025"],
-  ["Octopus Deploy", "https://octopus.com/", "events/Octopus%2520Deploy_Logo_LightMode_Digital_2024_AtDAV1u.png", "2025"],
-  ["CircleCI", "https://circleci.com/", "events/black-png%25403x_T07MXjy.png", "2025"],
-  ["Nutanix", "https://www.nutanix.com/", "events/Nutanix-Logo-Charcoal-Gray-Digital_3clsw0h.png", "2025"],
-  ["AppsCode", "https://appscode.com/", "events/appscode-logo-1280x640_0d4WKiU.png", "2025"],
-  ["Heroku", "https://www.heroku.com/", "events/Logo_dark%2520_CMYK_heroku-1_HsW02cu.png", "2025"],
+  ["Intuit", "https://www.linkedin.com/showcase/intuitoss", "intuit.png", "2025 · 2026"],
+  ["Red Hat", "https://www.redhat.com/", "red-hat.png", "2025 · 2026"],
+  ["Teleport", "https://goteleport.com/", "teleport.png", "2025 · 2026"],
+  ["Plural", "https://www.plural.sh/", "plural.png", "2026"],
+  ["Akuity", "https://akuity.io/", "akuity.png", "2026"],
+  ["Solo.io", "https://www.solo.io/", "solo-io.png", "2026"],
+  ["Testkube", "https://testkube.io/", "testkube.png", "2026"],
+  ["DuploCloud", "https://duplocloud.com/", "duplocloud.png", "2026"],
+  ["Tyk", "https://tyk.io/", "tyk.png", "2026"],
+  ["Google", "https://opensource.google/", "google.png", "2025"],
+  ["vCluster", "https://www.vcluster.com/", "vcluster.png", "2025"],
+  ["Nirmata", "https://nirmata.com/", "nirmata.png", "2025"],
+  ["Mirantis", "https://www.mirantis.com/", "mirantis.png", "2025"],
+  ["Komodor", "https://komodor.com/", "komodor.png", "2025"],
+  ["SUSE", "https://www.suse.com/", "suse.png", "2025"],
+  ["groundcover", "https://www.groundcover.com/", "groundcover.png", "2025"],
+  ["Cast AI", "https://cast.ai/", "cast-ai.png", "2025"],
+  ["Sidero Labs", "https://www.siderolabs.com/", "sidero-labs.png", "2025"],
+  ["AWS", "https://aws.amazon.com/", "aws.png", "2025"],
+  ["Tigera", "https://www.tigera.io/", "tigera.png", "2025"],
+  ["Dagger", "https://dagger.io/", "dagger.png", "2025"],
+  ["Isovalent", "https://isovalent.com/", "isovalent.png", "2025"],
+  ["Octopus Deploy", "https://octopus.com/", "octopus-deploy.png", "2025"],
+  ["CircleCI", "https://circleci.com/", "circleci.png", "2025"],
+  ["Nutanix", "https://www.nutanix.com/", "nutanix.png", "2025"],
+  ["AppsCode", "https://appscode.com/", "appscode.png", "2025"],
+  ["Heroku", "https://www.heroku.com/", "heroku.png", "2025"],
 ];
 const PARTNERS = [
-  ["KubeCrash", "https://www.kubecrash.io/", "events/KubeCrash-Logo-Dark1_fXyIeug.png", "2025 · 2026"],
-  ["Merge Forward", "https://community.cncf.io/merge-forward/", "events/Merge-Forward-Horizontal-Artwork_hxGR6kN.png", "2025 · 2026"],
-  ["KubeEvents", "https://kube.events/", "sponsors/logo-light-bg_ojOuQQp.png", "2025 · 2026"],
-  ["WeMakeDevs", "https://www.wemakedevs.org/", "sponsors/blob_U7AJGrO", "2026"],
-  ["Kubesimplify", "https://kubesimplify.com/", "sponsors/blob_AXMBn8s", "2026"],
+  ["KubeCrash", "https://www.kubecrash.io/", "kubecrash.png", "2025 · 2026"],
+  ["Merge Forward", "https://community.cncf.io/merge-forward/", "merge-forward.png", "2025 · 2026"],
+  ["KubeEvents", "https://kube.events/", "kubeevents.png", "2025 · 2026"],
+  ["WeMakeDevs", "https://www.wemakedevs.org/", "wemakedevs.png", "2026"],
+  ["Kubesimplify", "https://kubesimplify.com/", "kubesimplify.png", "2026"],
 ];
 
 // ---------------------------------------------------------------------------
@@ -107,7 +108,7 @@ setInterval(tick, 30000);
 function renderLogos(list, el) {
   el.innerHTML = list.map(([name, url, logo, years]) => `
     <li><a href="${url}" target="_blank" rel="noopener" title="${name}">
-      <img src="${CDN + logo}" alt="${name}" loading="lazy" referrerpolicy="no-referrer" onerror="logoFallback(this)">
+      <img src="${LOGO_DIR + logo}" alt="${name}" loading="lazy" onerror="logoFallback(this)">
       <span class="years">${years}</span>
     </a></li>`).join("");
 }

@@ -14,7 +14,7 @@ Plain HTML/CSS/JS, no build step. Open `index.html` in a browser to preview.
 | Past sponsors / partners | `SPONSORS` and `PARTNERS` in `assets/js/main.js` |
 | 2026 photos | `assets/img/2026/` (resized to 1600px) |
 
-Sponsor logos currently load from CNCF's community-site CDN (res.cloudinary.com). If a logo fails, the sponsor's name shows instead.
+Sponsor logos are in `assets/img/sponsors/` (downloaded from the CNCF community event pages). If a logo fails to load, the sponsor name shows instead.
 
 ## Deploying (one-time setup)
 
