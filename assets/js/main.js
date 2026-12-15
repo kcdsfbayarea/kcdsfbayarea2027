@@ -3,7 +3,7 @@
 // ---------------------------------------------------------------------------
 const LINKS = {
   prospectus: "assets/docs/kcd-sf-bay-area-2027-sponsorship-prospectus.pdf",
-  tickets: "#",    // TODO: Tickets URL
+  tickets: "https://luma.com/kcd-jhc9",
   cfp: "#",        // TODO: CFP URL (e.g. Sessionize)
 };
 
@@ -67,11 +67,6 @@ document.querySelectorAll("[data-link]").forEach((a) => {
     a.title = "Link coming soon";
   }
 });
-
-// Drop the "Available soon" line once a tickets URL is set
-if (LINKS.tickets && LINKS.tickets !== "#") {
-  document.querySelectorAll(".tickets-soon").forEach((el) => el.remove());
-}
 
 // Drop the "Opens Jan 4, 2027" line once the CFP is open
 const CFP_OPENS = new Date("2027-01-04T00:00:00-08:00");
