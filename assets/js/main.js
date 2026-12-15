@@ -2,7 +2,7 @@
 // Site settings: edit these when real links are ready.
 // ---------------------------------------------------------------------------
 const LINKS = {
-  prospectus: "assets/docs/kcd-sf-bay-area-2027-sponsorship-prospectus.pdf",
+  prospectus: "https://canva.link/7w812kgb3sd8bdx",
   tickets: "https://luma.com/kcd-jhc9",
   cfp: "#",        // TODO: CFP URL (e.g. Sessionize)
 };
